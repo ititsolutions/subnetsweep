@@ -1,0 +1,98 @@
+# Trademark policy
+
+**"SubnetSweep" and the SubnetSweep logo are trademarks of ITITSolutions
+LLC.** The source code in this repository is licensed under
+GPL-3.0-or-later, but the trademarks are not.
+
+This is a standard arrangement for open-source projects that are also
+sold as a product — Mozilla Firefox, Mozilla Thunderbird, and Chromium
+all do the same thing. The code is free. The brand is not.
+
+## What you may do
+
+- Use, copy, modify, and run the source code under the terms of
+  GPL-3.0-or-later.
+- Build the software from source for your own use, inside your
+  company, or on your own devices, under the original name.
+- Refer to the software by name ("I use SubnetSweep", "SubnetSweep 1.0.1
+  does X") in articles, reviews, blog posts, documentation, tutorials,
+  comparison charts, or social posts. This is nominative use and is
+  always allowed.
+- Fork the repository on GitHub. Keeping the name "subnetsweep" in your
+  GitHub fork URL is fine — forks are understood to be derivative work.
+
+## What you may not do
+
+You may not redistribute, publish, or sell any build, derivative, fork,
+or packaged copy of this software under the name **"SubnetSweep"** or any
+confusingly similar name (including but not limited to "SubnetSweep Pro",
+"SubnetSweep Plus", "SubnetSweep Free", "Subnet Sweep", "SubNet Sweep",
+"SubnetSweeper").
+
+You may not use the SubnetSweep logo or the icon files in
+`src-tauri/icons/` in any redistribution.
+
+You may not describe your build as "SubnetSweep" or as the official
+SubnetSweep product.
+
+You may not register a domain name, social-media account, app-store
+listing, package-manager entry (Chocolatey, winget, Scoop, npm, Homebrew,
+etc.), or store listing (Nexus Mods, Microsoft Store, etc.) under the
+name "SubnetSweep" or a confusingly similar name.
+
+If you redistribute a modified version of the source, you must:
+
+- change the product name in `src-tauri/tauri.conf.json`
+  (`productName` and `identifier`),
+- change the crate name in `src-tauri/Cargo.toml`,
+- change the package name in `package.json`,
+- change the window title in `tauri.conf.json`,
+- replace the icon files in `src-tauri/icons/` with your own,
+- remove references to "SubnetSweep" and the SubnetSweep logo from any
+  installer, uninstaller, bundle metadata, documentation, and
+  user-facing text you ship.
+
+You may state, factually and prominently, that your fork is based on
+SubnetSweep — for example, "MyFork is a fork of SubnetSweep by
+ITITSolutions LLC". That is factual attribution, not branding.
+
+## Why
+
+This policy protects users. Someone who searches for "SubnetSweep" and
+downloads a build should know that it is the official build from
+ititsolutions.com, with the signature, support, and warranty we attach to
+it. A fork that calls itself "SubnetSweep" could be malicious, out of
+date, or unsupported, and we would end up carrying the reputational
+damage for a product we did not ship.
+
+It also protects the business. SubnetSweep is a commercial product sold
+for $9.99 at ititsolutions.com/subnetsweep. The paid version supports
+further development, including of this open-source release. Letting
+anyone redistribute "SubnetSweep" under the same name undermines that.
+
+## Enforcement
+
+If you redistribute a derivative under the name "SubnetSweep" or use the
+logo without permission, we will ask you to stop. If you do not stop, we
+will enforce the trademark through the usual channels: a cease-and-desist
+notice, a DMCA-style takedown with the hosting platform
+(GitHub, package registries, app stores, Twitter/X, etc.), and if
+necessary a lawsuit in California, where ITITSolutions LLC is registered.
+
+We would much rather not. Please just rename your fork.
+
+## Questions, permission requests, licensing
+
+If you want to use the name or logo in a specific way that this policy
+does not clearly allow — a book, a conference talk, a press article, an
+integration — email **admin@ititsolutions.com** and ask. We are
+reasonable.
+
+## Attribution
+
+This policy was modeled on Mozilla's trademark policy and WordPress's
+trademark FAQ, both widely considered fair and well drafted.
+
+ITITSolutions LLC
+California, United States
+admin@ititsolutions.com

@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules
+node_modules/
+
+# Build output / bundlers
+/dist
+/dist-windows
+/.vite
+**/target/
+
+# Compiled binaries (build artifacts)
+*.exe
+*.msi
+*.pdb
+
+# Secrets and signing material - never commit
+.env
+.env.*
+*.pem
+*.key
+*_key
+*.pfx
+backup-codes*.txt
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+*.log
+
+# Local archives
+_archive*/
+
+# Verification scratch (kept out of release, generated during build verification)
+/.verify/
+
+# IDE state
+/.vscode/
+/.idea/

@@ -1,0 +1,65 @@
+[package]
+name = "subnetsweep"
+version = "1.0.1"
+description = "SubnetSweep - Network Discovery Tool"
+authors = ["ITITSolutions LLC <admin@ititsolutions.com>"]
+license = "GPL-3.0-or-later"
+repository = "https://github.com/ititsolutions/subnetsweep"
+edition = "2021"
+
+[lib]
+name = "subnetsweep_lib"
+# Desktop-only build: rlib is sufficient for the bin to link statically.
+# cdylib is only needed for Tauri mobile (Android/iOS) targets, and on
+# x86_64-pc-windows-gnu it triggers a 64K DLL-export-ordinal overflow in
+# mingw's bfd linker (rust-lang/rust#95604). Re-add for mobile builds.
+crate-type = ["rlib"]
+
+[[bin]]
+name = "subnetsweep"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+thiserror = "1"
+
+# Network discovery
+if-addrs = "0.13"
+ipnet = "2"
+dns-lookup = "2"
+
+# SNMP
+snmp = "0.2"
+
+# HTTP client (used by discovery/ping.rs for HTTP title grabbing)
+reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+
+# XML parsing (used by discovery/nmap.rs)
+quick-xml = { version = "0.36", features = ["serialize"] }
+
+# Utilities
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+regex = "1"
+log = "0.4"
+env_logger = "0.11"
+
+[target.'cfg(windows)'.dependencies]
+wmi = "0.14"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
